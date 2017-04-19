@@ -1,2 +1,2 @@
-[Home](Home)
-[Page 2](page-2)
+* [Home](Home)
+* [Page 2](page-2)
